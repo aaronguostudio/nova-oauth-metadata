@@ -1,0 +1,17 @@
+{
+  "client_id": "https://aaronguostudio.github.io/nova-oauth-metadata/zocks-nova-local-client.json",
+  "client_name": "Nova Local MCP Connector",
+  "client_uri": "https://aaronguostudio.github.io/nova-oauth-metadata/",
+  "redirect_uris": [
+    "http://localhost:9011/api/auth/mcp/zocks/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "ext_user:list ext_user:read user:list user:read room_session:list room_session:read airesult:list airesult:read ai_agent_result:list ai_agent_result:read ai_agent:read insights:read"
+}
